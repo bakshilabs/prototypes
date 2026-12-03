@@ -3324,7 +3324,8 @@ button {
 .hero__layout[hidden],
 .section[hidden],
 .case__ask[hidden],
-.titleblock[hidden] {
+.titleblock[hidden],
+.footer[hidden] {
   display: none !important;
 }
 
