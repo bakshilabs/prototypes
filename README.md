@@ -1,6 +1,6 @@
 # Bakshi Labs
 
-The personal website of Arpan Bakshi, served by GitHub Pages at https://bakshilabs.github.io/profile/.
+The personal website of Arpan Bakshi, served by GitHub Pages at https://bakshilabs.github.io/prototypes/.
 
 It is a static single page with no build step. Edit the files directly and push to `main`.
 
