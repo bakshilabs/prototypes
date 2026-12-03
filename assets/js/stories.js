@@ -1296,10 +1296,28 @@
     live.forEach(build);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { live.forEach(function (s) { s.render(s.t); }); });
     var resizeTimer = 0;
-    window.addEventListener("resize", function () {
+    function rebuildSoon() {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(function () { live.forEach(build); }, 150);
-    });
+    }
+    window.addEventListener("resize", rebuildSoon);
+    // Safari can measure a story before the page has finished its layout and pick
+    // the tall (phone) drawing on a desktop. Check again once the page has loaded
+    // and whenever a story's own width changes; build() skips stories whose mode holds.
+    window.addEventListener("load", function () { live.forEach(build); });
+    if ("ResizeObserver" in window) {
+      var widths = new Map();
+      var ro = new ResizeObserver(function (entries) {
+        var changed = entries.some(function (en) {
+          var w = Math.round(en.contentRect.width);
+          var was = widths.get(en.target);
+          widths.set(en.target, w);
+          return was !== undefined && was !== w;
+        });
+        if (changed) rebuildSoon();
+      });
+      live.forEach(function (s) { ro.observe(s.host); });
+    }
 
     window.BakshiStories = {
       at: function (slug, t) {
