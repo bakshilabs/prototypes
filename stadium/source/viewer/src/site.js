@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 export const SITE = {
-  name: 'Aviva Stadium, Dublin',
+  name: 'Stadium, Dublin',
   latitude: 53.3352,
   longitude: -6.2284,
   timeZone: 0,

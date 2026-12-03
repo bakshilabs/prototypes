@@ -36,7 +36,7 @@ SEARCH_DAYS = 7
 MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 site = json.loads(SUN_JSON.read_text())
-location = Location('Aviva Stadium', 'IRL', latitude=site['latitude'], longitude=site['longitude'],
+location = Location('Stadium', 'IRL', latitude=site['latitude'], longitude=site['longitude'],
                     time_zone=site['timeZone'], elevation=5)
 sunpath = Sunpath.from_location(location)
 epw = EPW(str(EPW_PATH))

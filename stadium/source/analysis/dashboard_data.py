@@ -45,7 +45,7 @@ _ctx = {}
 
 def load_weather():
     sun = json.loads(SUN_JSON.read_text())
-    location = Location('Aviva Stadium', 'IRL', latitude=sun['latitude'], longitude=sun['longitude'],
+    location = Location('Stadium', 'IRL', latitude=sun['latitude'], longitude=sun['longitude'],
                         time_zone=sun['timeZone'], elevation=5)
     sunpath = Sunpath.from_location(location)
     epw = EPW(str(EPW_PATH))

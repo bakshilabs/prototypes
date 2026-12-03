@@ -264,7 +264,7 @@ function buildAbout() {
   const d = $('about');
   const close = h('button', { class: 'ghost close', type: 'button', onclick: () => d.close() }, 'Close');
   d.replaceChildren(close, h('h2', { id: 'aboutTitle' }, 'About this analysis'),
-    h('p', {}, 'This page shows modelled sun exposure and outdoor thermal comfort for the pitch and seating bowl of the Aviva Stadium in Dublin, for every hour of a typical year. The results come from a model and were not measured on site.'),
+    h('p', {}, 'This page shows modelled sun exposure and outdoor thermal comfort for the pitch and seating bowl of a stadium in Dublin, for every hour of a typical year. The results come from a model and were not measured on site.'),
     h('h3', {}, 'What the colours mean'),
     h('ul', {}, h('li', {}, 'Thermal stress uses the Universal Thermal Climate Index (UTCI). It is the air temperature that would feel the same to a person, once sun, sky, wind and humidity are taken into account. Between 9 and 26 °C there is no thermal stress. Below 9 °C is cold stress and above 26 °C is heat stress.'),
       h('li', {}, 'Sun and shade shows whether each point can see the sun in that hour.'),

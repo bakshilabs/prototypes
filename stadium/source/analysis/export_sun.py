@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / 'viewer' / 'public' / 'data' / 'sun.json'
 STEP_MIN = 10
 
-location = Location('Aviva Stadium', 'IRL', latitude=53.3352, longitude=-6.2284,
+location = Location('Stadium', 'IRL', latitude=53.3352, longitude=-6.2284,
                     time_zone=0, elevation=5)
 sunpath = Sunpath.from_location(location)
 

@@ -1,4 +1,4 @@
-// Fits the stadium model footprint to the OpenStreetMap outline of the Aviva Stadium.
+// Fits the stadium model footprint to the OpenStreetMap outline of the stadium.
 // Unknowns: bearing of the model's +Z axis (beta, degrees clockwise from true north) and the position of the model origin
 // (east, north metres from the reference point in geo.mjs). Scale is fixed at 1 (the model is in true millimetres).
 //   (e, n) = x * (-cos beta, sin beta) + z * (sin beta, cos beta) + (te, tn)

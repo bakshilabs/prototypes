@@ -311,7 +311,7 @@
       io.observe(el);
     });
   }
-  /* Aviva Stadium: load the live analysis in place on click. Phones open the full page instead. */
+  /* Stadium example: load the live analysis in place on click. Phones open the full page instead. */
   (function () {
     var wide = window.matchMedia("(min-width: 720px)");
     Array.prototype.forEach.call(document.querySelectorAll("[data-embed-load]"), function (link) {

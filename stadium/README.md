@@ -1,10 +1,10 @@
-# Aviva Stadium: sun and thermal comfort
+# Stadium: sun and thermal comfort
 
-An interactive analysis of sun exposure and outdoor thermal comfort at the Aviva Stadium in Dublin, with a short film made from the same results.
+An interactive analysis of sun exposure and outdoor thermal comfort at a stadium in Dublin, with a short film made from the same results.
 
 - [Open the analysis](./)
 - [Explore the digital twin](twin.html)
-- [Watch the film](film/aviva-solar-comfort.mp4)
+- [Watch the film](film/stadium-solar-comfort.mp4)
 
 ## What it shows
 

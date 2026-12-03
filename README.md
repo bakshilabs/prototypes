@@ -11,6 +11,7 @@ It is a static single page with no build step. Edit the files directly and push 
 | `agents-3d.html` | The 3D version of the agent slide show, linked from the 3D view button on the flat deck |
 | `workflows.html` | The Workflow Discovery slide show, linked from the Workflows menu item |
 | `training.html` | The AI training programme slide show for small businesses, linked from the Training menu item |
+| `stadium/` | The stadium example project: the interactive analysis, digital twin and film, embedded on the home page. Its README covers how it was made |
 | `assets/css/site.css` | Styles, with the colour and type tokens at the top |
 | `assets/js/site.js` | Navigation, case-study sheets, walkthrough steps, demo video, copy button |
 | `assets/js/stories.js` | The seven animated tool stories, each with a wide and a phone layout |
