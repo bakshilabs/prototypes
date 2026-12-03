@@ -76,7 +76,7 @@
       },
       { rootMargin: "-45% 0px -50% 0px" }
     );
-    ["top", "work", "method", "services", "about", "contact"].forEach(function (id) {
+    ["top", "work", "stadium", "method", "services", "about", "contact"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) io.observe(el);
     });
