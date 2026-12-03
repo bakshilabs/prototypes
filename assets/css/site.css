@@ -3325,3 +3325,56 @@ button {
 .section[hidden] {
   display: none !important;
 }
+
+/* Aviva Stadium: a preview image that swaps for the live analysis on click */
+.embed {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  max-height: 88vh;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--paper-deep);
+  box-shadow: var(--shadow), 0 0 0 1px var(--line);
+}
+.embed__poster,
+.embed__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.embed__poster {
+  object-fit: cover;
+  object-position: left top;
+  transition: filter 0.3s var(--ease);
+}
+.embed:hover .embed__poster {
+  filter: brightness(0.94);
+}
+.embed__load {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 12px 30px -12px rgba(12, 27, 36, 0.5);
+}
+.embed.is-live .embed__load,
+.embed.is-live .embed__poster {
+  display: none;
+}
+.embed__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-top: 20px;
+  font-size: 15px;
+}
+.embed__links a {
+  color: var(--teal-deep);
+  text-underline-offset: 3px;
+}
+@media (max-width: 719px) {
+  .embed {
+    aspect-ratio: 4 / 3;
+  }
+}

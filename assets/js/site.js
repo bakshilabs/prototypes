@@ -311,4 +311,23 @@
       io.observe(el);
     });
   }
+  /* Aviva Stadium: load the live analysis in place on click. Phones open the full page instead. */
+  (function () {
+    var wide = window.matchMedia("(min-width: 720px)");
+    Array.prototype.forEach.call(document.querySelectorAll("[data-embed-load]"), function (link) {
+      link.addEventListener("click", function (e) {
+        if (!wide.matches) return;
+        e.preventDefault();
+        var box = link.closest("[data-embed]");
+        var frame = document.createElement("iframe");
+        frame.className = "embed__frame";
+        frame.src = link.getAttribute("data-src");
+        frame.title = link.getAttribute("data-title");
+        frame.setAttribute("allow", "fullscreen");
+        box.appendChild(frame);
+        box.classList.add("is-live");
+        frame.focus();
+      });
+    });
+  })();
 })();
