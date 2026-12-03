@@ -3319,3 +3319,9 @@ button {
 .section--about {
   padding-top: clamp(56px, 6vw, 88px);
 }
+
+/* Hidden home page sections: the hidden attribute wins over their display rules */
+.hero__layout[hidden],
+.section[hidden] {
+  display: none !important;
+}
