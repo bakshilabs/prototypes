@@ -1251,9 +1251,9 @@
       host.classList.add("is-live");
     });
 
-    function modeFor(s) {
-      if (!s.def.size) return "wide";
-      return s.host.getBoundingClientRect().width < 520 ? "tall" : "wide";
+    // every device shows the side-by-side desktop drawing, scaled to fit
+    function modeFor() {
+      return "wide";
     }
     function beat(s, t) {
       var idx = 0, from = 0, to = s.def.dur;

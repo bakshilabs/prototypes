@@ -1995,14 +1995,6 @@ button {
 }
 
 @media (max-width: 760px) {
-  .mc {
-    grid-template-columns: 1fr;
-  }
-  .mc__chat {
-    height: 250px;
-    border-left: 0;
-    border-top: 1px solid var(--ink-line);
-  }
   .beats > span {
     font-size: 9.5px;
     letter-spacing: 0.06em;
@@ -2995,20 +2987,6 @@ button {
   height: 0;
   min-height: 100%;
 }
-@media (max-width: 1000px) {
-  .feature .mc:not(.is-tall) {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .feature .mc:not(.is-tall) .mc__viewer {
-    aspect-ratio: 4 / 3;
-  }
-  .feature .mc:not(.is-tall) .mc__chat {
-    height: 280px;
-    min-height: 0;
-    border-left: 0;
-    border-top: 1px solid var(--ink-line);
-  }
-}
 /* Open phone menu keeps paper and ink over dark sections */
 @media (max-width: 900px) {
   .nav.is-open,
@@ -3274,15 +3252,6 @@ button {
     min-height: calc(2 * 1.35em + 10px);
   }
 }
-/* Tablet ModelChat: a shorter viewer leaves the chat room for a whole exchange */
-@media (max-width: 1000px) {
-  .feature .mc:not(.is-tall) .mc__viewer {
-    aspect-ratio: 16 / 10;
-  }
-  .feature .mc:not(.is-tall) .mc__chat {
-    height: 320px;
-  }
-}
 @media (min-width: 761px) and (max-width: 1100px) {
   .walk__steps {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3382,4 +3351,15 @@ button {
   .embed {
     aspect-ratio: 4 / 3;
   }
+}
+
+/* ModelChat keeps its side-by-side layout everywhere: below 720px it is drawn
+   at 720px wide and scaled down as a whole, like the drawn demos */
+.feature__media.is-scaled {
+  position: relative;
+}
+.feature__media.is-scaled .mc {
+  width: 720px;
+  transform: scale(var(--mc-scale, 1));
+  transform-origin: 0 0;
 }

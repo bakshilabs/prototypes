@@ -330,4 +330,29 @@
       });
     });
   })();
+  /* ModelChat: below 720px, draw the side-by-side demo at 720px and scale it to fit */
+  (function () {
+    var media = document.querySelector(".feature__media");
+    var mc = media && media.querySelector(".mc");
+    if (!mc) return;
+    var BASE = 720;
+    function fit() {
+      media.classList.remove("is-scaled");
+      media.style.height = "";
+      var w = media.clientWidth;
+      if (w >= BASE) return;
+      var k = w / BASE;
+      media.classList.add("is-scaled");
+      media.style.setProperty("--mc-scale", k.toFixed(4));
+      media.style.height = Math.round(mc.offsetHeight * k) + "px";
+    }
+    fit();
+    window.addEventListener("load", fit);
+    if ("ResizeObserver" in window) {
+      var lastW = media.clientWidth;
+      new ResizeObserver(function () {
+        if (media.clientWidth !== lastW) { lastW = media.clientWidth; fit(); }
+      }).observe(media);
+    } else window.addEventListener("resize", fit);
+  })();
 })();
