@@ -649,7 +649,7 @@ function show(step, opts) {
   capEl.classList.add("is-in");
   statsEl.hidden = !step.finding;
   if (step.finding) runCountUps(statsEl);
-  ctaEl.hidden = !step.explore;
+  if (ctaEl) ctaEl.hidden = !step.explore;
   backBtn.hidden = !(step.explore && step.tool);
   const total = STEPS.length;
   countEl.textContent = cur >= 0 ? pad(cur + 1) + " / " + pad(total) : "Explore";
@@ -930,11 +930,6 @@ function buildList() {
       });
     }
     if (ul.children.length) sec.appendChild(ul);
-    if (step.explore) {
-      const cta = el("a", "x-cta", "Start a conversation");
-      cta.href = "index.html#contact";
-      sec.appendChild(cta);
-    }
     listEl.appendChild(sec);
   });
   runCountUps(listEl);

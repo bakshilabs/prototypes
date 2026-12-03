@@ -3322,7 +3322,8 @@ button {
 
 /* Hidden home page sections: the hidden attribute wins over their display rules */
 .hero__layout[hidden],
-.section[hidden] {
+.section[hidden],
+.case__ask[hidden] {
   display: none !important;
 }
 
