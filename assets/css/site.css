@@ -3325,7 +3325,8 @@ button {
 .section[hidden],
 .case__ask[hidden],
 .titleblock[hidden],
-.footer[hidden] {
+.footer[hidden],
+.head[hidden] {
   display: none !important;
 }
 
